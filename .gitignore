@@ -1,0 +1,20 @@
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Données volumineuses (très important pour le CSV Kaggle !)
+data/creditcard.csv
+*.csv
+
+# Fichiers de logs Spark/Kafka
+*.log
+
+# IDEs
+.vscode/
+.idea/
